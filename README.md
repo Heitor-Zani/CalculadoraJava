@@ -1,6 +1,6 @@
 # Calculadora Java
 
-Projeto de uma calculadora desenvolvida em Java, utilizando conceitos básicos de lógica de programação.
+Aplicação de calculadora desenvolvida em Java, com o objetivo de praticar lógica de programação e aprimorar conhecimentos nos fundamentos da linguagem.
 
 ## Funcionalidades
 
