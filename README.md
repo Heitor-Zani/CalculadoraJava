@@ -1,8 +1,12 @@
-#Calculadora Java
+# Calculadora Java
+
+--
 
 Projeto de uma calculadora desenvolvida em Java, utilizando conceitos básicos de lógica de programação.
 
-#Funcionalidades
+--
+
+## Funcionalidades
 
 Adição (+)
 
@@ -16,7 +20,7 @@ Verificação de divisão por zero
 
 Possibilidade de realizar várias operações
 
-#Tecnologias utilizadas
+## Tecnologias utilizadas
 
 Java
 
@@ -24,7 +28,7 @@ Scanner
 
 Tratamento de exceções
 
-#Conceitos praticados
+## Conceitos praticados
 
 Estruturas condicionais (if e switch)
 
@@ -34,7 +38,7 @@ Métodos
 
 Tratamento de exceções (try, catch e finally)
 
-3Como executar
+## Como executar
 
 Clone este repositório.
 
