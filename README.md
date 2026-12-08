@@ -8,7 +8,6 @@ Projeto de uma calculadora desenvolvida em Java, utilizando conceitos básicos d
 - Subtração (-)
 - Multiplicação (*)
 - Divisão (/)
-- Verificação de divisão por zero
 - Possibilidade de realizar várias operações
 
 ## Tecnologias utilizadas
@@ -30,3 +29,19 @@ Projeto de uma calculadora desenvolvida em Java, utilizando conceitos básicos d
 - Abra o projeto em uma IDE Java.
 - Execute a classe CalculadoraApp.java.
 - Utilize o terminal para realizar os cálculos.
+
+## Exemplo de execução
+
+Digite o valor um:
+10
+
+Digite a operação (+, -, *, /):
++
+
+Digite o valor dois:
+5
+
+Resultado: 15.0
+
+Deseja realizar uma nova operação? (S/N):
+S
